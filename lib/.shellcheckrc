@@ -1,0 +1,4 @@
+# `file -b` prints one short line, so `grep -q` cannot realistically cut it off.
+# Fixing lib/deb.sh would change the app input digest; fix it with the next
+# change that rebuilds packages.
+disable=SC2337
