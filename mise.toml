@@ -1,6 +1,6 @@
 # Tool pins for omarchy-apps and its gates (core ADR-0043).
 [tools]
-shellcheck = "0.11.0"
-actionlint = "1.7.7"
-jq = "1.8.1"
-node = "24.22.2"
+shellcheck = "0.12.0"
+actionlint = "1.7.12"
+jq = "1.8.2"
+node = "24.24.0"
