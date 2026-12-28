@@ -1,8 +1,8 @@
 {
   "voxtype": {
-    "url": "https://github.com/peteonrails/voxtype/releases/download/v1.3.2/voxtype-1.3.2-linux-x86_64-avx2",
-    "sha256": "5f06d4236c01f43693db7b4a7e3827677d86d999b8080a1d2427688335e6702c",
-    "version": "1.3.2"
+    "url": "https://github.com/peteonrails/voxtype/releases/download/v1.4.5/voxtype-1.4.5-linux-x86_64-avx2",
+    "sha256": "35f3b942da26d7e4f0b2a069fae5a74de2ccff8571678205994f951f64c3ce0c",
+    "version": "1.4.5"
   },
   "moonlight-qt": {
     "url": "https://github.com/moonlight-stream/moonlight-qt/releases/download/v6.2.0/Moonlight-6.2.0-x86_64.AppImage",
